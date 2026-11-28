@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كويز البرمجة | اختبر معلوماتك</title>
+<meta name="description" content="اختبار برمجة تفاعلي بمؤقت ونتيجة فورية — نموذج تدريبي من تصميم وبرمجة سامح محمود.">
+<meta name="theme-color" content="#0B0A14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Tajawal:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span></span><span></span></div>
+
+<main class="shell">
+
+  <section class="card start" id="startScreen">
+    <p class="pill">٨ أسئلة · ١٥ ثانية لكل سؤال</p>
+    <h1>اختبر <em>معلوماتك</em><br>في البرمجة</h1>
+    <p class="sub">أسئلة سريعة عن الويب والخوارزميات، بشرح لكل إجابة. النتيجة بتتسجّل على جهازك، وأعلى نتيجة بتفضل محفوظة.</p>
+    <button class="btn" id="startBtn">ابدأ الاختبار</button>
+    <p class="best">أعلى نتيجة ليك: <strong id="bestScore">—</strong></p>
+  </section>
+
+  <section class="card quiz" id="quizScreen" hidden>
+    <header class="qhead">
+      <span class="count" id="counter">1 / 8</span>
+      <div class="timer" id="timer" aria-live="polite"><b>15</b><i></i></div>
+    </header>
+    <div class="progress"><span id="progressBar"></span></div>
+    <h2 id="question">—</h2>
+    <div class="answers" id="answers"></div>
+    <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+    <button class="btn ghost" id="nextBtn" hidden>السؤال التالي</button>
+  </section>
+
+  <section class="card result" id="resultScreen" hidden>
+    <div class="ring" id="ring"><span id="scoreTxt">0</span><small>من 8</small></div>
+    <h2 id="verdict">—</h2>
+    <p class="sub" id="verdictSub">—</p>
+    <div class="stats">
+      <div><strong id="statRight">0</strong><span>صح</span></div>
+      <div><strong id="statWrong">0</strong><span>غلط</span></div>
+      <div><strong id="statBest">—</strong><span>أعلى نتيجة</span></div>
+    </div>
+    <div class="result-actions">
+      <button class="btn" id="againBtn">جرّب تاني</button>
+      <button class="btn ghost" id="homeBtn">الصفحة الأولى</button>
+    </div>
+  </section>
+
+  <p class="credit">نموذج تدريبي من تصميم وبرمجة <strong>سامح محمود</strong></p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
